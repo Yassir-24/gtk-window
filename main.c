@@ -19,7 +19,7 @@ int main(int argc, char**  argv){
 void activate(GtkApplication *app, gpointer data){
 	GtkWidget *window;
 	window = gtk_application_window_new(app);
-	gtk_window_set_title (GTK_WINDOW (window), "deezNuts");
+	gtk_window_set_title (GTK_WINDOW (window), "First Window Lets go");
 	gtk_window_set_default_size (GTK_WINDOW (window), 600, 200);
 	gtk_window_present(GTK_WINDOW(window));
 }
